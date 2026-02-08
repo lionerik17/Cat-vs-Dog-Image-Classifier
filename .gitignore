@@ -1,0 +1,12 @@
+.idea/
+Lib/
+Scripts/
+share/
+test/
+train/
+venv/
+
+pyenv.cfg
+.env
+*.keras
+*.h5
